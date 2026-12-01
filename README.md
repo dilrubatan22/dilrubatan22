@@ -28,7 +28,6 @@ I'm passionate about exploring the intersection of software, hardware and intell
 
 ## 💻 Tech Stack & Skills
 
-### 🎀 Programming Languages
 
 <h2 align="center">💻 Programming Languages</h2>
 
