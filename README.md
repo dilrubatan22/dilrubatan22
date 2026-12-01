@@ -26,8 +26,6 @@ I'm passionate about exploring the intersection of software, hardware and intell
 
 **My goal:** To develop innovative technologies that combine software, hardware and robotics to solve real-world problems.
 
-## 💻 Tech Stack & Skills
-
 
 <h2 align="center">💻 Programming Languages</h2>
 
